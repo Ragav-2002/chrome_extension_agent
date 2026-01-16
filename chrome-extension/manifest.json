@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "AI Agent Chatbot",
+  "version": "1.0",
+  "description": "A Chrome extension for chatting with an AI agent.",
+  "host_permissions": ["http://127.0.0.1:5000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Agent Chat"
+  }
+}
